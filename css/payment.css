@@ -1,0 +1,194 @@
+/* ===== GLOBAL STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('../image/pexels-jodaarba-2204880.jpg') center/cover no-repeat fixed;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f9d342;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #f9d342;
+  border-bottom: 2px solid #f9d342;
+}
+
+/* ===== PAYMENT SECTION ===== */
+.payment {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(4px);
+  text-align: center;
+}
+
+.payment h1 {
+  color: #f9d342;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.payment-options {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: #f9d342;
+  color: #000;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fff;
+  transform: scale(1.05);
+}
+
+.secure-note {
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+/* ===== BOOKING SUMMARY ===== */
+.summary-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 30px auto;
+  max-width: 500px;
+  backdrop-filter: blur(4px);
+  text-align: left;
+}
+
+.summary-card h3 {
+  color: #f9d342;
+  margin-bottom: 15px;
+}
+
+/* ===== TRUST BADGES & MOBILE PAYMENTS ===== */
+.trust-badges img,
+.mobile-payments img {
+  height: 40px;
+  margin: 10px;
+  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+}
+
+.trust-badges,
+.mobile-payments {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+/* ===== OFFER TIMER ===== */
+.offer-timer {
+  font-size: 1.1rem;
+  color: #f9d342;
+  margin: 20px 0;
+}
+
+/* ===== CHAT PROMPT ===== */
+.chat-prompt {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #f9d342;
+  padding: 10px 15px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.chat-prompt a {
+  color: #000;
+  text-decoration: none;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: rgba(0, 0, 0, 0.85);
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-top: 60px;
+}
+
+footer a {
+  color: #f9d342;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .payment {
+    padding: 20px;
+  }
+
+  .payment-options {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

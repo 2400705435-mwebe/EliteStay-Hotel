@@ -1,0 +1,12 @@
+hotel-management/
+│
+├── index.html        ← Home page
+├── about.html        ← About page
+├── contact.html      ← Contact page
+├── assets/
+│   ├── images/
+│   │   └── hotel.jpg
+│   ├── audio/
+│   │   └── welcome.mp3
+│   └── video/
+│       └── tour.mp4

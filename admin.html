@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | EliteStay</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
+    <header class="navbar">
+        <div class="logo">EliteStay Admin</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="booking.html">Book</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                <li><a href="payment.html">Payment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== ADMIN DASHBOARD ===== -->
+    <main class="dashboard">
+        <h1>Admin Dashboard</h1>
+
+        <nav class="admin-nav">
+            <a href="#bookings">Manage Bookings</a>
+            <a href="#rooms">Room Availability</a>
+            <a href="#reports">Reports</a>
+        </nav>
+
+        <section id="bookings">
+            <h2>Bookings</h2>
+            <p>View and manage current room bookings.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Room</th>
+                        <th>Check-in</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Katasi Mwebe</td>
+                        <td>Double</td>
+                        <td>2025-10-10</td>
+                        <td>Confirmed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="rooms">
+            <h2>Room Availability</h2>
+            <p>Dynamically update prices and room status (Mock-up).</p>
+            <button class="btn">Update Room Rates</button>
+        </section>
+
+        <section id="reports">
+            <h2>Reports</h2>
+            <p>Generate PDF/Excel reports of bookings and revenue.</p>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2025 EliteStay Hotel. All rights reserved.</p>
+    </footer>
+</body>
+</html>

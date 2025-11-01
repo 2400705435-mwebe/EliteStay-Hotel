@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Secure Payment | EliteStay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/payment.css" />
+</head>
+<body>
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="navbar">
+    <div class="logo">EliteStay Hotel</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+        <li><a href="payment.html" class="active">Payment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== PAYMENT SECTION ===== -->
+  <section class="payment">
+    <h1>Make a Payment</h1>
+    <p>Choose your payment method below:</p>
+
+    <div class="payment-options">
+      <a href="https://www.paypal.com" target="_blank" class="btn">Pay with PayPal</a>
+      <a href="https://www.stripe.com" target="_blank" class="btn">Pay with Stripe</a>
+    </div>
+
+    <p class="secure-note">🔒 Secure SSL encrypted transaction. You’ll receive confirmation via email/SMS.</p>
+
+    <!-- Booking Summary -->
+    <div class="summary-card">
+      <h3>Booking Summary</h3>
+      <p><strong>Guest:</strong> Katasi Mwebe</p>
+      <p><strong>Room Type:</strong> Double</p>
+      <p><strong>Check-in:</strong> Oct 10, 2025</p>
+      <p><strong>Total:</strong> $320</p>
+    </div>
+
+    <!-- Trust Badges -->
+    <div class="trust-badges">
+      <img src="image/ssl.png" alt="SSL Secured" />
+      <img src="image/verified.png" alt="Verified Payment" />
+      <img src="image/guarantee.png" alt="Satisfaction Guarantee" />
+    </div>
+
+    <!-- Mobile Payment Icons -->
+    <div class="mobile-payments">
+      <img src="image/applepay.png" alt="Apple Pay" />
+      <img src="image/googlepay.png" alt="Google Pay" />
+      <img src="image/mtnmoney.png" alt="MTN Mobile Money" />
+    </div>
+
+    <!-- Offer Timer -->
+    <div class="offer-timer">
+      🎉 Book now and get 10% off! Offer ends in <span id="timer">05:00</span>
+    </div>
+  </section>
+
+  <!-- Chat Prompt -->
+  <div class="chat-prompt">
+    <a href="contact.html">💬 Need help? Chat with us</a>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 EliteStay Hotel. All rights reserved.</p>
+  </footer>
+
+  <!-- Countdown Script -->
+  <script>
+    let time = 300;
+    const timer = document.getElementById("timer");
+    setInterval(() => {
+      if (time > 0) {
+        time--;
+        const minutes = String(Math.floor(time / 60)).padStart(2, "0");
+        const seconds = String(time % 60).padStart(2, "0");
+        timer.textContent = `${minutes}:${seconds}`;
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
